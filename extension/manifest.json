@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Page Lens",
+  "version": "1.0",
+  "description": "Ask questions about the current page content using Gemini.",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["http://localhost:8000/*"],
+  "developer": {
+    "name": "Ritvik Bhardwaj",
+    "url": "https://github.com/ritviks-github"
+  },
+  "icons": {
+    "16": "icons/logo.png",
+    "48": "icons/logo.png",
+    "128": "icons/logo.png"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
